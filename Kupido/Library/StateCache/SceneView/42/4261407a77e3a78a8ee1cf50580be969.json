@@ -1,0 +1,9 @@
+<<<<<<< Updated upstream
+﻿{"cameraMode":{"drawMode":0,"name":"Shaded","section":"Shading Mode"},"sceneLighting":true,"audioPlay":false,"sceneViewState":{"m_AlwaysRefresh":false,"showFog":true,"showSkybox":true,"showFlares":true,"showImageEffects":true,"showParticleSystems":true,"showVisualEffectGraphs":true,"m_FxEnabled":true},"in2DMode":true,"pivot":{"x":257.1142578125,"y":145.94094848632813,"z":-0.9832691550254822},"rotation":{"x":0.0,"y":0.0,"z":0.0,"w":1.0},"size":260.8391418457031,"orthographic":true}
+=======
+<<<<<<< HEAD
+﻿{"cameraMode":{"drawMode":0,"name":"Shaded","section":"Shading Mode"},"sceneLighting":true,"audioPlay":false,"sceneViewState":{"m_AlwaysRefresh":false,"showFog":true,"showSkybox":true,"showFlares":true,"showImageEffects":true,"showParticleSystems":true,"showVisualEffectGraphs":true,"m_FxEnabled":true},"in2DMode":true,"pivot":{"x":242.77078247070313,"y":47.16617202758789,"z":-579.9698486328125},"rotation":{"x":0.0,"y":0.0,"z":0.0,"w":1.0},"size":313.6768493652344,"orthographic":true}
+=======
+﻿{"cameraMode":{"drawMode":0,"name":"Shaded","section":"Shading Mode"},"sceneLighting":true,"audioPlay":false,"sceneViewState":{"m_AlwaysRefresh":false,"showFog":true,"showSkybox":true,"showFlares":true,"showImageEffects":true,"showParticleSystems":true,"showVisualEffectGraphs":true,"m_FxEnabled":true},"in2DMode":true,"pivot":{"x":257.1142578125,"y":145.94094848632813,"z":-0.9832691550254822},"rotation":{"x":0.0,"y":0.0,"z":0.0,"w":1.0},"size":260.8391418457031,"orthographic":true}
+>>>>>>> 5e0f805917fae97b3efbda3801a9bb7b6546f065
+>>>>>>> Stashed changes

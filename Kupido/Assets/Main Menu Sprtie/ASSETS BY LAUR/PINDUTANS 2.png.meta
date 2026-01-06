@@ -1,0 +1,828 @@
+fileFormatVersion: 2
+guid: b5a376a20c62a1c4d94578f6b462d672
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6473413419911865722
+    second: PINDUTANS 2_0
+  - first:
+      213: -6480770699315883652
+    second: PINDUTANS 2_1
+  - first:
+      213: -6789954326317265999
+    second: PINDUTANS 2_2
+  - first:
+      213: 2128135079088442572
+    second: PINDUTANS 2_3
+  - first:
+      213: 312247107363070736
+    second: PINDUTANS 2_4
+  - first:
+      213: -2055559760632450505
+    second: PINDUTANS 2_5
+  - first:
+      213: -2068244649214156116
+    second: PINDUTANS 2_6
+  - first:
+      213: -785862102355459843
+    second: PINDUTANS 2_7
+  - first:
+      213: -7987800658136100589
+    second: PINDUTANS 2_8
+  - first:
+      213: -6781767310815538364
+    second: PINDUTANS 2_9
+  - first:
+      213: -8326714892407104136
+    second: PINDUTANS 2_10
+  - first:
+      213: 2215767587407467032
+    second: PINDUTANS 2_11
+  - first:
+      213: 6194022994849933440
+    second: PINDUTANS 2_12
+  - first:
+      213: -3346146787673299917
+    second: PINDUTANS 2_13
+  - first:
+      213: -1712384697375214098
+    second: PINDUTANS 2_14
+  - first:
+      213: 4080290316956300775
+    second: PINDUTANS 2_15
+  - first:
+      213: -5847634499497832070
+    second: PINDUTANS 2_16
+  - first:
+      213: -8114540304620259591
+    second: PINDUTANS 2_17
+  - first:
+      213: -3747393998863955129
+    second: PINDUTANS 2_18
+  - first:
+      213: 6191366593645148708
+    second: PINDUTANS 2_19
+  - first:
+      213: -7089985933285951650
+    second: PINDUTANS 2_20
+  - first:
+      213: -898391717885783332
+    second: PINDUTANS 2_21
+  - first:
+      213: 7614911668929855151
+    second: PINDUTANS 2_22
+  - first:
+      213: 6203444436989870549
+    second: PINDUTANS 2_23
+  - first:
+      213: 5083211965954255585
+    second: PINDUTANS 2_24
+  - first:
+      213: 3319630540269472772
+    second: PINDUTANS 2_25
+  - first:
+      213: -2809264945682913152
+    second: PINDUTANS 2_26
+  - first:
+      213: 7203848977980065336
+    second: PINDUTANS 2_27
+  - first:
+      213: -6935154579456600266
+    second: PINDUTANS 2_28
+  - first:
+      213: -7689280482165972022
+    second: PINDUTANS 2_29
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PINDUTANS 2_0
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75e712353f26d950800000000000000
+      internalID: 6473413419911865722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_1
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c715484b26daf06a0800000000000000
+      internalID: -6480770699315883652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_2
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bb8bb2d38c35c1a0800000000000000
+      internalID: -6789954326317265999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_3
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc4d1f3497a88d10800000000000000
+      internalID: 2128135079088442572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_4
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 013e48cf613555400800000000000000
+      internalID: 312247107363070736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_5
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7327aecd94f2973e0800000000000000
+      internalID: -2055559760632450505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_6
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca2ecf6137e1c43e0800000000000000
+      internalID: -2068244649214156116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_7
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df049a2e49e0815f0800000000000000
+      internalID: -785862102355459843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_8
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3119a236f91a52190800000000000000
+      internalID: -7987800658136100589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_9
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 726
+        width: 143
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443db79ef8252e1a0800000000000000
+      internalID: -6781767310815538364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d9e141ce0917c80800000000000000
+      internalID: -8326714892407104136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_11
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8121f3091ecffbe10800000000000000
+      internalID: 2215767587407467032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_12
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088a1a2b81795f550800000000000000
+      internalID: 6194022994849933440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_13
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3342b6aa9391091d0800000000000000
+      internalID: -3346146787673299917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_14
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee5b22ab0336c38e0800000000000000
+      internalID: -1712384697375214098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_15
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e575aacc6a10a830800000000000000
+      internalID: 4080290316956300775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_16
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a71dc11a76709dea0800000000000000
+      internalID: -5847634499497832070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_17
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f6f48be59c536f80800000000000000
+      internalID: -8114540304620259591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_18
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b884833059efbc0800000000000000
+      internalID: -3747393998863955129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_19
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 584
+        width: 143
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42a70781d172ce550800000000000000
+      internalID: 6191366593645148708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_20
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 346
+        width: 317
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5779f7ab5f4b9d90800000000000000
+      internalID: -7089985933285951650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_21
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 346
+        width: 317
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2d3421e754883f0800000000000000
+      internalID: -898391717885783332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_22
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 346
+        width: 317
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae7a8e31d99da960800000000000000
+      internalID: 7614911668929855151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_23
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 346
+        width: 317
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d187a229df071650800000000000000
+      internalID: 6203444436989870549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_24
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 346
+        width: 317
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eae7bcd9523b8640800000000000000
+      internalID: 5083211965954255585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_25
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 211
+        width: 316
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40ccc426362b11e20800000000000000
+      internalID: 3319630540269472772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_26
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 211
+        width: 316
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088ec908a6c7309d0800000000000000
+      internalID: -2809264945682913152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_27
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 211
+        width: 316
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83600145a7639f360800000000000000
+      internalID: 7203848977980065336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_28
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 211
+        width: 316
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637d01d67a161cf90800000000000000
+      internalID: -6935154579456600266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PINDUTANS 2_29
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 211
+        width: 316
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac3272a14203a4590800000000000000
+      internalID: -7689280482165972022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

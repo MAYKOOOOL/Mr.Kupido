@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Target
+  - NPC
+  - Left
+  - Right
+  - Up
+  - Down
+  - Wall
+  - Break
+  - Bounce
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Platform
+  - 
+  - 
+  - 
+  - 
+  - Background
+  - particle
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Road
+    uniqueID: 2427628169
+    locked: 0
+  - name: Tao
+    uniqueID: 2871748917
+    locked: 0
+  - name: Tahob
+    uniqueID: 3606053539
+    locked: 0
+  - name: Cursor
+    uniqueID: 2727070643
+    locked: 0
